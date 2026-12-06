@@ -1,0 +1,4 @@
+{"tick":0,"inputs":{"jump":false},"state":{"physics":"a","ai":"clean"}}
+{"tick":1,"inputs":{"jump":true},"state":{"physics":"b","ai":"clean"}}
+{"tick":2,"inputs":{"jump":false},"state":{"physics":"c","ai":"clean"}}
+{"tick":3,"inputs":{"jump":false},"state":{"physics":"d","ai":"clean"}}
